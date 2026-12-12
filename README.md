@@ -37,3 +37,7 @@ See [LICENSE](./LICENSE) for details.
 Code portions were borrowed from [frutbunn](https://www.shadertoy.com/user/frutbunn) and other open source shader projects.
 
 ---
+
+## MiSTer
+
+The [mister](mister/README.md) folder holds the M-CRT video preset for MiSTer FPGA (filters, gamma curve, preset), with its build and deploy tools.
